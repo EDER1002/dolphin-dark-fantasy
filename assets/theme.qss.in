@@ -1,0 +1,23 @@
+/* Only applied to the explicitly launched Dolphin process. */
+QMainWindow { background-color: #0d0b13; }
+QToolBar { background-color: #14101c; border-image: url("@ASSETS@/frame.svg") 31 31 31 31 stretch stretch; border-width: 12px; spacing: 3px; }
+QDockWidget { color: #e9e0f0; border-image: url("@ASSETS@/frame.svg") 31 31 31 31 stretch stretch; border-width: 8px; }
+QDockWidget::title { background: #171020; color: #ddc8ef; padding: 5px; }
+QStatusBar { background: #14101c; border-image: url("@ASSETS@/frame.svg") 31 31 31 31 stretch stretch; border-width: 9px; }
+QStatusBar::item { border: none; }
+QToolButton, QPushButton { border: 1px solid transparent; border-radius: 5px; padding: 4px; }
+QToolButton:hover, QPushButton:hover { background-color: #2e1945; border-color: #9460c6; }
+QToolButton:checked, QPushButton:pressed { background-color: #4d2272; border-color: #c58aff; }
+QLineEdit, QComboBox, QSpinBox { background: #111019; color: #f2e8fc; border: 1px solid #67517a; border-radius: 5px; padding: 4px; }
+QLineEdit:focus, QComboBox:focus { border-color: #be82ff; }
+QMenu { background-color: #15101e; color: #efe7f5; border: 1px solid #8c60ad; padding: 4px; }
+QMenu::item { padding: 5px 20px 5px 12px; }
+QMenu::item:selected { background-color: #552d79; }
+QMenu::item:disabled { color: #897d96; }
+QTabBar::tab { background: #191321; padding: 6px 12px; border: 1px solid #39284b; }
+QTabBar::tab:selected { color: #f0dcff; background: #352045; border-color: #a775d7; }
+QTreeView::item:selected, QListView::item:selected { background-color: #532a7b; color: #fff2ff; }
+QProgressBar { background-color: #1b1622; border: 1px solid #665477; border-radius: 5px; text-align: center; }
+QProgressBar::chunk { background: qlineargradient(x1:0,y1:0,x2:0,y2:1, stop:0 #e3adff, stop:0.5 #9c45ea, stop:1 #552487); border-radius: 4px; }
+QSplitter::handle { background: #35243f; }
+QToolTip { color: #f2e8ff; background: #20152e; border: 1px solid #9361bb; }

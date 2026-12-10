@@ -1,0 +1,11 @@
+/build/
+/build-*/
+/dist/
+*.so
+*.o
+*.user
+*.log
+.env
+.env.*
+__pycache__/
+/private/
