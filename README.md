@@ -21,9 +21,8 @@ Real application screenshot using custom background artwork on Arch Linux and Hy
 
 Dolphin Dark Fantasy Edition is an experimental C++17/Qt6 style plugin and launcher inspired by gothic fantasy. It draws custom artwork in the file view, adds SVG ornamentation and violet accents, and keeps the system's existing file and folder icon theme. The Obsidian Dragon icon identifies the themed launcher only. No global wallpaper, compositor configuration, MIME defaults or system packages are changed by the installer.
 
-![Bundled original background artwork, not a Dolphin screenshot](assets/background.jpg)
 
-The image above is the bundled background asset, not a screenshot. See [screenshot policy](screenshots/README.md). The public edition uses original geometric gothic artwork; the earlier private goblin reference is not distributed because its provenance is unverified.
+See [screenshot policy](screenshots/README.md). The public edition uses original geometric gothic artwork; the earlier private goblin reference is not distributed because its provenance is unverified.
 
 ## Install (Arch Linux)
 
