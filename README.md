@@ -7,6 +7,12 @@
 
 ![Status: alpha](https://img.shields.io/badge/status-alpha-70508a) ![C++17](https://img.shields.io/badge/C%2B%2B-17-555) ![Qt6](https://img.shields.io/badge/Qt-6-555) ![License](https://img.shields.io/badge/license-GPL--3.0--or--later-555)
 
+## Custom Background Showcase
+
+![Dolphin Dark Fantasy on Arch Linux](screenshots/dolphin-dark-fantasy-showcase.png)
+
+Real application screenshot using custom background artwork on Arch Linux and Hyprland. The illustrated background is not included in the published release.
+
 ## What is Dolphin?
 
 [KDE Dolphin](https://apps.kde.org/dolphin/) is a free and open-source graphical file manager from the KDE community. It supports browsing, copying, moving, searching and organizing files, tabs, split views, previews and network locations. This project uses the installed Dolphin application, not a separate file manager or a fork.
@@ -48,7 +54,7 @@ Close themed windows, then run `~/.local/share/dolphin-dark-fantasy-v0.1.2/unins
 
 ## Status and compatibility
 
-Alpha software. The v0.1.0 prototype was compiled and loaded in Arch Linux with Hyprland 0.57.2 and Dolphin 26.08.3; the v0.2.0 experimental branch was not retained. This v0.1.2 publication candidate has not yet been compiled or visually validated on that system. CI is configured to test Qt6 builds and a simulated graphics view, not a real Dolphin session. No pixel-perfect recreation of concept art, animated magic, or compatibility with every KDE version is promised. See [validation checklist](docs/TESTING.md).
+Alpha software. The v0.1.0 prototype was compiled and loaded in Arch Linux with Hyprland 0.57.2 and Dolphin 26.08.3; the v0.2.0 experimental branch was not retained. Version v0.1.2-alpha compiled successfully and passed its isolated Qt6 smoke test on Arch Linux. CI is configured to test Qt6 builds and a simulated graphics view, not a real Dolphin session. No pixel-perfect recreation of concept art, animated magic, or compatibility with every KDE version is promised. See [validation checklist](docs/TESTING.md).
 
 ## Documentation
 

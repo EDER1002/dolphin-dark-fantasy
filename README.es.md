@@ -4,6 +4,12 @@
 
 [English](README.md) · [Personalización](docs/CUSTOMIZATION.md)
 
+## Vista previa personalizada
+
+![Dolphin Dark Fantasy en Arch Linux](screenshots/dolphin-dark-fantasy-showcase.png)
+
+Captura real de la aplicación con un fondo personalizado en Arch Linux y Hyprland. El fondo ilustrado no está incluido en el release publicado.
+
 ## ¿Qué es Dolphin?
 
 [Dolphin](https://apps.kde.org/dolphin/) es el gestor de archivos gráfico, libre y de código abierto de KDE. Permite explorar, buscar, copiar, mover y organizar archivos, usar pestañas, vistas divididas, previsualizaciones y ubicaciones de red.
@@ -33,4 +39,4 @@ Cierra la ventana temática y ejecuta `~/.local/share/dolphin-dark-fantasy-v0.1.
 
 ## Estado
 
-Versión alfa. La v0.1.0 se compiló y cargó en Arch Linux, Hyprland 0.57.2, Dolphin 26.08.3. La v0.1.2 aún requiere validación real. No se promete fidelidad exacta al concepto ni soporte universal. El fondo público es una ilustración geométrica original; la imagen privada de goblins no se redistribuye por derechos no verificados. [Licencia y recursos](ASSETS.md).
+Versión alfa. La v0.1.0 se compiló y cargó en Arch Linux, Hyprland 0.57.2, Dolphin 26.08.3. La v0.1.2-alpha compiló correctamente y superó su prueba automatizada de Qt6 en Arch Linux. No se promete fidelidad exacta al concepto ni soporte universal. El fondo público es una ilustración geométrica original; la imagen privada de goblins no se redistribuye por derechos no verificados. [Licencia y recursos](ASSETS.md).
